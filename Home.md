@@ -1,6 +1,24 @@
 # Creating a GPT Model for Hindi High-Level Plan
 This document outlines the steps involved in creating a GPT (Generative Pre-trained Transformer) model for the Hindi language. The goal is to develop a model that can generate coherent and contextually relevant text in Hindi. The process can be divided into two main parts: data gathering and creating a user interface for prompt generation.
 
+## 1. Data Gathering
+Gather a large dataset in Hindi. The data should ideally contain all forms of Hindi text, from books and news to conversational transcripts and social media posts.
+
+## 2. Data Cleaning and Preprocessing
+This involves removing unnecessary parts from the text like HTML tags and normalizing the text, which can include lowercasing, removing punctuations, and resolving abbreviations. Tokenization is another crucial part.
+
+## 3. Training a Language Model
+The processed data can then be used to train a language model. GPT is based on the Transformer architecture, and its code is open-source and available on GitHub. However, training such a model from scratch requires a lot of computational power.
+
+## 4. Fine-tuning
+After training, the model can be fine-tuned on a smaller specific dataset, like a dataset of Hindi news articles if the final goal is to generate news articles.
+
+## 5. Evaluation and Improvement
+The model's performance is evaluated using metrics like Perplexity, BLEU score, etc. If the performance is not satisfactory, the model is improved by tuning its hyperparameters or increasing the training data, and the process is repeated.
+
+
+I am working on Two things
+
 ## Data Gathering
 To train a GPT model for Hindi, a diverse and extensive dataset needs to be collected. The dataset should encompass various forms of Hindi text, including books, news articles, conversational transcripts, social media posts, songs, movie subtitles, and poems. English translations, if available, can be beneficial for certain applications like translation models. The following steps outline the data gathering process:
 
