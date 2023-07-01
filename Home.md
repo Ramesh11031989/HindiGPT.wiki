@@ -10,7 +10,7 @@ To train a GPT model for Hindi, a diverse and extensive dataset needs to be coll
 
 3. **Movie Subtitles in Hindi (With English Translations if Available)**: Extract subtitles from Hindi movies, which provide conversational Hindi examples. These subtitles can help the model understand dialogue-style text and informal language usage. If English translations of the subtitles are available, they can be used for translation purposes.
 
-4. *Hindi Poems (With English Translations if Available)**: Include Hindi poems in the dataset to expose the model to artistic and traditional language usage. Poems can help the model learn complex sentence structures and enrich its vocabulary. English translations of the poems can aid in understanding nuanced language usage.
+4. **Hindi Poems (With English Translations if Available)**: Include Hindi poems in the dataset to expose the model to artistic and traditional language usage. Poems can help the model learn complex sentence structures and enrich its vocabulary. English translations of the poems can aid in understanding nuanced language usage.
 
 5. **Expanding the Data Pool**: Continuously add more data to improve the model's understanding and generation of text. This can involve incorporating new forms of data like speech-to-text transcriptions, user-generated content, and other colloquial and formal Hindi texts.
 
@@ -19,12 +19,12 @@ To train a GPT model for Hindi, a diverse and extensive dataset needs to be coll
 ## User Interface for Prompt Generation
 Creating a user interface similar to ChatGPT allows users to interact with the HindiGPT model and generate text based on their prompts. The user interface should support various features to enhance user experience and accommodate different script preferences. Here are the key components of the user interface:
 
-1. Toggle Switch for Script Choice: Implement a toggle switch that enables users to choose between writing prompts in Devanagari or Roman script.
+1. **Toggle Switch for Script Choice**: Implement a toggle switch that enables users to choose between writing prompts in Devanagari or Roman script.
 
-2. Mixed Script Input: Support mixed script input, known as Hinglish, where users can write prompts using a combination of Hindi and English within the same text.
+2. **Mixed Script Input**: Support mixed script input, known as Hinglish, where users can write prompts using a combination of Hindi and English within the same text.
 
-3. Autocorrect and Understanding in Both Scripts: HindiGPT, the underlying model, should have autocorrect capabilities for both Devanagari and Roman scripts. This ensures that the model can better understand and interpret user input in either script.
+3. **Autocorrect and Understanding in Both Scripts**: HindiGPT, the underlying model, should have autocorrect capabilities for both Devanagari and Roman scripts. This ensures that the model can better understand and interpret user input in either script.
 
-4. Dual Script Responses: Based on the user's chosen script (selected through the toggle switch or a button), HindiGPT should be capable of providing responses in either Devanagari or Roman script, ensuring compatibility with the user's preference.
+4. **Dual Script Responses**: Based on the user's chosen script (selected through the toggle switch or a button), HindiGPT should be capable of providing responses in either Devanagari or Roman script, ensuring compatibility with the user's preference.
 
 By incorporating these features into the user interface, users can easily interact with the HindiGPT model and generate text in Hindi while having the flexibility to choose their preferred script and receive responses in the desired script format.
